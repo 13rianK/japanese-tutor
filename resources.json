@@ -1,0 +1,507 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "Curated Japanese learning resources for the japanese-tutor skill. Used for personalized recommendations in Step 2.5.",
+    "last_updated": "2026-03-08",
+    "selection_notes": "Filter by level, goals, weakArea, and pace. Return top pick + 2 alternatives per category. Always include 'why_for_user' note drawn from history.md context."
+  },
+
+  "textbooks": [
+    {
+      "id": "genki",
+      "title": "Genki I & II",
+      "subtitle": "An Integrated Course in Elementary Japanese",
+      "level": ["beginner", "lower-intermediate"],
+      "cost": "$40–60 per volume",
+      "pace": ["thorough", "balanced"],
+      "focus": ["grammar", "vocab", "reading", "listening"],
+      "testPrep": ["JLPT N5", "JLPT N4"],
+      "goals": ["trip", "test", "casual"],
+      "why": "Balanced grammar + vocabulary, widely adopted, companion workbooks and online resources available. Aligns well with JLPT N5/N4 scope.",
+      "bestFor": "Structured learners who want a comprehensive foundation. The gold standard for beginner textbooks.",
+      "links": {
+        "publisher": "https://genki.japantimes.co.jp",
+        "search": "Genki Japanese textbook"
+      }
+    },
+    {
+      "id": "minna-no-nihongo",
+      "title": "Minna no Nihongo",
+      "subtitle": "Shokyu (Beginner) Series",
+      "level": ["beginner", "lower-intermediate"],
+      "cost": "$30–50 per volume",
+      "pace": ["thorough"],
+      "focus": ["grammar", "sentence patterns"],
+      "testPrep": ["JLPT N5", "JLPT N4"],
+      "goals": ["trip", "test", "casual"],
+      "why": "Highly structured, used widely in Japanese language schools. Great for grammar-heavy learners who want methodical coverage.",
+      "bestFor": "Learners who prefer a classroom-style progression with clear grammar scaffolding.",
+      "links": {
+        "publisher": "https://www.3anet.co.jp/np/en/books/2300/",
+        "search": "Minna no Nihongo textbook"
+      }
+    },
+    {
+      "id": "japanese-for-busy-people",
+      "title": "Japanese for Busy People",
+      "level": ["beginner", "lower-intermediate"],
+      "cost": "$25–40",
+      "pace": ["brisk"],
+      "focus": ["practical", "daily life", "travel"],
+      "testPrep": [],
+      "goals": ["trip", "casual"],
+      "why": "Moves quickly through practical phrases and structures. Good for learners with a deadline (trip, event) who need functional Japanese fast.",
+      "bestFor": "People who want to get to practical use quickly without deep grammar theory.",
+      "links": {
+        "search": "Japanese for Busy People textbook"
+      }
+    },
+    {
+      "id": "tobira",
+      "title": "Tobira: Gateway to Advanced Japanese",
+      "level": ["intermediate", "upper-intermediate"],
+      "cost": "$40–55",
+      "pace": ["thorough", "balanced"],
+      "focus": ["grammar", "reading", "kanji", "culture"],
+      "testPrep": ["JLPT N3", "JLPT N2"],
+      "goals": ["test", "casual"],
+      "why": "The standard bridge textbook for post-beginner learners. Integrates reading, grammar, and culture authentically.",
+      "bestFor": "Learners who have finished Genki or equivalent and want to push to intermediate level.",
+      "links": {
+        "publisher": "https://tobiraweb.9640.jp",
+        "search": "Tobira Japanese textbook"
+      }
+    },
+    {
+      "id": "dictionary-basic-grammar",
+      "title": "A Dictionary of Basic Japanese Grammar",
+      "subtitle": "Makino & Tsutsui",
+      "level": ["beginner", "lower-intermediate", "intermediate"],
+      "cost": "$30–45",
+      "pace": ["thorough", "balanced", "brisk"],
+      "focus": ["grammar", "reference"],
+      "testPrep": ["JLPT N5", "JLPT N4", "JLPT N3"],
+      "goals": ["test", "casual", "trip"],
+      "why": "The definitive grammar reference. Not a textbook — a reference dictionary. Perfect for looking up why something is or isn't correct.",
+      "bestFor": "Learners who keep hitting grammar walls and want a reliable reference to consult.",
+      "links": {
+        "search": "Dictionary of Basic Japanese Grammar Makino"
+      }
+    }
+  ],
+
+  "vocab_tools": [
+    {
+      "id": "anki",
+      "name": "Anki",
+      "type": "flashcard / SRS app",
+      "level": ["all"],
+      "cost": "Free (desktop & Android) / $25 one-time (iOS)",
+      "pace": ["all"],
+      "modality": ["visual", "spaced-repetition"],
+      "goals": ["all"],
+      "why": "Spaced repetition algorithm surfaces words right before you forget them. Highly customizable. Community decks available for JLPT vocab and kanji.",
+      "setupTime": "30–45 min initial setup",
+      "recommendedDecks": [
+        "Core 2000/6000 Japanese vocabulary deck",
+        "JLPT N5/N4 vocabulary deck",
+        "Particle mastery deck"
+      ],
+      "links": {
+        "app": "https://apps.ankiweb.net",
+        "decks": "https://ankiweb.net/shared/decks/japanese"
+      }
+    },
+    {
+      "id": "wanikani",
+      "name": "WaniKani",
+      "type": "kanji + vocab SRS web app",
+      "level": ["beginner", "lower-intermediate", "intermediate"],
+      "cost": "Free (first 3 levels) / ~$10/month",
+      "pace": ["balanced", "brisk"],
+      "modality": ["visual", "gamified", "spaced-repetition"],
+      "goals": ["test", "casual"],
+      "why": "Gamified kanji + vocabulary learning using radicals → kanji → vocab progression. Highly engaging with a strong community. Best for learners who struggle with kanji.",
+      "setupTime": "10 min to start",
+      "links": {
+        "site": "https://www.wanikani.com"
+      }
+    },
+    {
+      "id": "jisho",
+      "name": "Jisho.org",
+      "type": "online dictionary",
+      "level": ["all"],
+      "cost": "Free",
+      "pace": ["all"],
+      "modality": ["reference"],
+      "goals": ["all"],
+      "why": "The best free Japanese dictionary online. Includes example sentences, kanji breakdown, JLPT level tags, and stroke order. Use it constantly.",
+      "links": {
+        "site": "https://jisho.org"
+      }
+    },
+    {
+      "id": "quizlet",
+      "name": "Quizlet",
+      "type": "flashcard app with community decks",
+      "level": ["all"],
+      "cost": "Free (basic) / $35/year (premium)",
+      "pace": ["all"],
+      "modality": ["visual", "game-based"],
+      "goals": ["all"],
+      "why": "Easy to use, large library of community Japanese decks. Good for learners who want something simpler than Anki.",
+      "links": {
+        "site": "https://quizlet.com"
+      }
+    },
+    {
+      "id": "memrise",
+      "name": "Memrise",
+      "type": "gamified vocab app",
+      "level": ["beginner", "lower-intermediate"],
+      "cost": "Free (basic) / ~$9/month (pro)",
+      "pace": ["brisk", "balanced"],
+      "modality": ["video", "gamified", "spaced-repetition"],
+      "goals": ["trip", "casual"],
+      "why": "Uses short video clips of native speakers for pronunciation. Fun and addictive for building vocabulary quickly.",
+      "links": {
+        "site": "https://www.memrise.com"
+      }
+    }
+  ],
+
+  "listening": [
+    {
+      "id": "nhk-easy-japanese",
+      "name": "NHK Easy Japanese Podcast",
+      "type": "podcast",
+      "level": ["beginner", "lower-intermediate"],
+      "cost": "Free",
+      "episodeLength": "2–5 min",
+      "pace": ["all"],
+      "topics": ["daily life", "travel", "culture"],
+      "goals": ["trip", "casual", "test"],
+      "features": ["transcripts", "slow speech", "furigana on website"],
+      "why": "Beginner-paced, slow and clear speech, full transcripts available. Perfect for building listening confidence without feeling overwhelmed.",
+      "links": {
+        "site": "https://www.nhk.or.jp/radirairu/easy/"
+      }
+    },
+    {
+      "id": "nihongo-con-teppei",
+      "name": "Nihongo con Teppei for Beginners",
+      "type": "podcast",
+      "level": ["lower-intermediate", "intermediate"],
+      "cost": "Free",
+      "episodeLength": "5–10 min",
+      "pace": ["balanced", "brisk"],
+      "topics": ["daily life", "conversation"],
+      "goals": ["trip", "casual"],
+      "why": "Native-speed monologue broken down naturally. Great for stepping up from slow podcasts to real conversational pace.",
+      "links": {
+        "search": "Nihongo con Teppei for Beginners podcast"
+      }
+    },
+    {
+      "id": "comprehensible-input",
+      "name": "Comprehensible Japanese (YouTube)",
+      "type": "YouTube channel",
+      "level": ["beginner", "lower-intermediate"],
+      "cost": "Free",
+      "episodeLength": "5–20 min",
+      "pace": ["thorough", "balanced"],
+      "topics": ["daily life", "culture", "grammar explanations"],
+      "goals": ["casual", "trip"],
+      "why": "Videos pitched at different levels (beginner, lower-intermediate). Speaker uses visual context to support comprehension — ideal for building intuition.",
+      "links": {
+        "youtube": "https://www.youtube.com/@cijapanese"
+      }
+    },
+    {
+      "id": "jlpt-listening-youtube",
+      "name": "JLPT Listening Practice (YouTube)",
+      "type": "YouTube channel / practice resource",
+      "level": ["beginner", "lower-intermediate", "intermediate"],
+      "cost": "Free",
+      "episodeLength": "10–30 min",
+      "pace": ["brisk"],
+      "topics": ["test format", "everyday scenarios"],
+      "goals": ["test"],
+      "testPrep": ["JLPT N5", "JLPT N4", "JLPT N3"],
+      "why": "Authentic JLPT-format listening practice with native-speed audio and time pressure. Essential if test prep is a goal.",
+      "links": {
+        "search": "JLPT N5 listening practice YouTube"
+      }
+    },
+    {
+      "id": "terrace-house",
+      "name": "Terrace House (Netflix)",
+      "type": "reality TV / immersion",
+      "level": ["lower-intermediate", "intermediate"],
+      "cost": "Netflix subscription",
+      "episodeLength": "30–45 min",
+      "pace": ["balanced"],
+      "topics": ["daily life", "conversation", "social situations"],
+      "goals": ["casual", "trip"],
+      "why": "Natural, unscripted Japanese conversation in a slice-of-life setting. Lower register speech patterns than drama. Start with Japanese subtitles.",
+      "links": {
+        "search": "Terrace House Netflix Japan"
+      }
+    }
+  ],
+
+  "speaking": [
+    {
+      "id": "tandem",
+      "name": "Tandem",
+      "type": "language exchange app",
+      "level": ["all"],
+      "cost": "Free (basic) / ~$7/month (pro)",
+      "pace": ["all"],
+      "goals": ["all"],
+      "why": "Connect with native Japanese speakers who want to learn your language. You each teach the other — no money changes hands. You control pace and topics.",
+      "timeCommitment": "15–30 min/week minimum",
+      "links": {
+        "site": "https://www.tandem.net"
+      }
+    },
+    {
+      "id": "hellotalk",
+      "name": "HelloTalk",
+      "type": "language exchange app",
+      "level": ["all"],
+      "cost": "Free (basic) / ~$7/month (pro)",
+      "pace": ["all"],
+      "goals": ["all"],
+      "why": "Similar to Tandem but with built-in correction tools — native speakers can correct your text in-app. Great for written practice with real speakers.",
+      "links": {
+        "site": "https://www.hellotalk.com"
+      }
+    },
+    {
+      "id": "italki",
+      "name": "iTalki",
+      "type": "1-on-1 tutoring marketplace",
+      "level": ["all"],
+      "cost": "$10–30/hour depending on tutor level",
+      "pace": ["all"],
+      "goals": ["trip", "test", "casual"],
+      "why": "Hire a professional Japanese tutor or community tutor for structured sessions. Immediate personalized feedback. High ROI for learners with specific goals.",
+      "timeCommitment": "30–60 min per session, 1–2x/week recommended",
+      "links": {
+        "site": "https://www.italki.com"
+      }
+    },
+    {
+      "id": "conversation-meetups",
+      "name": "Japanese Language Exchange Meetups",
+      "type": "in-person or virtual community",
+      "level": ["all"],
+      "cost": "Free",
+      "pace": ["all"],
+      "goals": ["trip", "casual"],
+      "why": "Community-based practice with no money required. Exposure to different accents and speaking styles. Social motivation to keep showing up.",
+      "finding": "Search Meetup.com for 'Japanese language exchange' or check local Japanese cultural centers.",
+      "links": {
+        "search": "Japanese language exchange meetup near me"
+      }
+    },
+    {
+      "id": "discord-communities",
+      "name": "Japanese Learning Discord Servers",
+      "type": "online community",
+      "level": ["all"],
+      "cost": "Free",
+      "pace": ["all"],
+      "goals": ["casual", "trip"],
+      "why": "Active communities for text and voice practice. Japanese-only channels, grammar help channels, and language partners. Available 24/7.",
+      "recommended": ["Japanese Language Study Discord", "WaniKani Community Discord"],
+      "links": {
+        "search": "Japanese language learning Discord server"
+      }
+    }
+  ],
+
+  "cultural": [
+    {
+      "id": "nhk-world-easy-news",
+      "name": "NHK World Easy News",
+      "type": "simplified news (reading + listening)",
+      "level": ["beginner", "lower-intermediate"],
+      "cost": "Free",
+      "topics": ["current events", "culture", "society"],
+      "goals": ["all"],
+      "why": "Real news written in simplified Japanese with furigana on all kanji. Keeps you current on Japanese events while building reading stamina.",
+      "links": {
+        "site": "https://www3.nhk.or.jp/news/easy/"
+      }
+    },
+    {
+      "id": "shirokuma-cafe",
+      "name": "Shirokuma Cafe (anime)",
+      "type": "anime / immersion",
+      "level": ["beginner", "lower-intermediate"],
+      "cost": "Free (some platforms) or subscription",
+      "topics": ["daily life", "slice of life", "animals"],
+      "goals": ["casual", "trip"],
+      "why": "Gentle, slow-paced dialogue aimed at young audiences — perfect for beginners. Vocabulary is practical daily life. Easy to follow without subtitles.",
+      "links": {
+        "search": "Shirokuma Cafe anime watch"
+      }
+    },
+    {
+      "id": "ghibli-films",
+      "name": "Studio Ghibli Films",
+      "type": "film / immersion",
+      "level": ["lower-intermediate", "intermediate"],
+      "cost": "Netflix (some regions) or purchase",
+      "topics": ["daily life", "culture", "nature"],
+      "goals": ["casual"],
+      "why": "Beautiful language, emotional engagement, and cultural depth. Vocabulary skews literary but dialogue is often slow and clear. Watch with Japanese subtitles.",
+      "recommended": ["My Neighbor Totoro (easy)", "Kiki's Delivery Service (moderate)", "Spirited Away (moderate)"],
+      "links": {
+        "search": "Studio Ghibli films Japanese Netflix"
+      }
+    },
+    {
+      "id": "cure-dolly-youtube",
+      "name": "Organic Japanese with Cure Dolly (YouTube)",
+      "type": "YouTube channel / grammar explanation",
+      "level": ["beginner", "lower-intermediate"],
+      "cost": "Free",
+      "topics": ["grammar", "particles", "structure"],
+      "goals": ["casual", "trip", "test"],
+      "why": "Explains Japanese grammar from a structural Japanese perspective rather than through English translation. Particularly excellent for particles (は vs が, に vs で).",
+      "links": {
+        "youtube": "https://www.youtube.com/@organicjapanesewithcuredol9925"
+      }
+    },
+    {
+      "id": "japan-travel-youtube",
+      "name": "Japan Travel YouTube Channels",
+      "type": "YouTube / cultural immersion",
+      "level": ["all"],
+      "cost": "Free",
+      "topics": ["travel", "food", "daily life", "culture"],
+      "goals": ["trip"],
+      "why": "Visual vocabulary reinforcement and cultural preparation for a trip. Hear real Japanese in context (train stations, restaurants, shops).",
+      "recommended": ["Paolo fromTOKYO", "Abroad in Japan", "Tokyo Lens"],
+      "links": {
+        "search": "Japan travel vlog YouTube"
+      }
+    }
+  ],
+
+  "test_prep": [
+    {
+      "id": "jlpt-official-tests",
+      "name": "JLPT Official Practice Workbooks",
+      "type": "official practice materials",
+      "level": ["beginner", "lower-intermediate", "intermediate", "upper-intermediate"],
+      "cost": "$15–25",
+      "pace": ["all"],
+      "testPrep": ["JLPT N5", "JLPT N4", "JLPT N3", "JLPT N2", "JLPT N1"],
+      "why": "Published by the JLPT organization itself. Authentic format, authentic difficulty. The only way to know exactly what to expect on test day.",
+      "links": {
+        "official": "https://www.jlpt.jp/e/samples/forlearners.html",
+        "search": "JLPT official practice workbook"
+      }
+    },
+    {
+      "id": "kanzen-mastered",
+      "name": "Kanzen Master Series (完全マスター)",
+      "type": "JLPT prep books",
+      "level": ["lower-intermediate", "intermediate", "upper-intermediate"],
+      "cost": "$25–40 per book",
+      "pace": ["thorough", "balanced"],
+      "testPrep": ["JLPT N5", "JLPT N4", "JLPT N3", "JLPT N2", "JLPT N1"],
+      "why": "The most comprehensive JLPT-specific prep series. Separate books for grammar, vocabulary, kanji, and reading. Deep coverage for serious test-takers.",
+      "links": {
+        "search": "Kanzen Master JLPT N5 book"
+      }
+    },
+    {
+      "id": "so-matome",
+      "name": "So-matome Series (そうまとめ)",
+      "type": "JLPT prep books",
+      "level": ["beginner", "lower-intermediate", "intermediate"],
+      "cost": "$20–35 per book",
+      "pace": ["brisk", "balanced"],
+      "testPrep": ["JLPT N5", "JLPT N4", "JLPT N3"],
+      "why": "More condensed than Kanzen Master — covers all test areas efficiently. Good for learners who want focused prep without excessive depth.",
+      "links": {
+        "search": "So-matome JLPT prep book"
+      }
+    },
+    {
+      "id": "jlpt-sensei",
+      "name": "JLPT Sensei (website)",
+      "type": "free online JLPT resource",
+      "level": ["all"],
+      "cost": "Free",
+      "pace": ["all"],
+      "testPrep": ["JLPT N5", "JLPT N4", "JLPT N3"],
+      "why": "Free vocabulary lists, grammar explanations, and practice quizzes organized by JLPT level. A solid starting point before investing in books.",
+      "links": {
+        "site": "https://jlptsensei.com"
+      }
+    }
+  ],
+
+  "weak_area_resources": {
+    "particles": [
+      {
+        "name": "Cure Dolly YouTube: Particle series",
+        "why": "Best explanation of は vs が and other particles from a structural perspective. Watch the first 10 episodes.",
+        "link": "https://www.youtube.com/@organicjapanesewithcuredol9925"
+      },
+      {
+        "name": "Anki: Particle Mastery deck",
+        "why": "Sentence-level flashcards that reinforce particle choice through context.",
+        "link_hint": "Search AnkiWeb for 'Japanese particles'"
+      },
+      {
+        "name": "Dictionary of Basic Japanese Grammar",
+        "why": "Look up each particle individually. The entries include rules, examples, and common errors."
+      }
+    ],
+    "verb_conjugation": [
+      {
+        "name": "Genki Chapters 5–6",
+        "why": "Best structured coverage of verb groups (ru-verbs, u-verbs, irregular) with practice exercises."
+      },
+      {
+        "name": "Jisho.org verb conjugation",
+        "why": "Type any verb into Jisho and select 'Show inflections' to see all conjugation forms instantly."
+      }
+    ],
+    "counter_words": [
+      {
+        "name": "Tae Kim's Guide: Counting",
+        "why": "Clear, free reference for the most common counter words. Use it as a quick lookup.",
+        "link": "https://guidetojapanese.org/learn/grammar/numbers"
+      }
+    ],
+    "politeness_levels": [
+      {
+        "name": "JapanesePod101: Keigo explanations",
+        "why": "Good introductory explanations of formal vs casual registers with audio examples."
+      },
+      {
+        "name": "Cure Dolly: Politeness levels",
+        "why": "Explains the structural basis for politeness rather than just memorization."
+      }
+    ],
+    "kanji": [
+      {
+        "name": "WaniKani",
+        "why": "SRS-based kanji learning using radical decomposition. Methodical and effective."
+      },
+      {
+        "name": "Remembering the Kanji (Heisig)",
+        "why": "Teaches kanji meanings through imaginative stories. Controversial but effective for some learners."
+      }
+    ]
+  }
+}
