@@ -5,7 +5,7 @@ description: >
   Use this skill whenever the user wants to practice Japanese, have a Japanese
   lesson, learn new Japanese words, do a Japanese tutoring session, or says
   anything like "let's do Japanese today", "Japanese practice", "start my
-  Japanese lesson", or "japanese-tutor". On first run, conducts a 15-question
+  Japanese lesson", or "japanese-tutor". On first run, conducts a 14-question
   baseline quiz to calibrate level, pace, and learning style. Every session
   teaches 5 new words with multiple examples, covers a grammar concept, runs a
   corrected dialogue with hint support, gives 10 graded practice questions, and
@@ -101,7 +101,7 @@ If the user wants to start a session, continue from Step 1B.
 
 ## Step 1A: Baseline Quiz (first session only)
 
-Welcome the user warmly. Explain this is a 15-question calibration quiz —
+Welcome the user warmly. Explain this is a 14-question calibration quiz —
 about 10 minutes — to tailor every future lesson to them. No wrong answers;
 it's just finding the right starting point.
 
@@ -365,8 +365,9 @@ sentence of their own before moving on. Correct gently and continue.
    (e.g., repeated particle mistakes), offer: "I've noticed [pattern] keeps
    coming up. Want some targeted resources for that?"
 
-**When triggered, read `~/.claude/japanese-tutor/resources.json`** and
-generate a personalized report. Filter resources by:
+**When triggered, read `resources.json` from this skill's own folder** (the
+folder that holds this SKILL.md, not `~/.claude/japanese-tutor/`) and generate
+a personalized report. Filter resources by:
 - `level` matching the user's current level
 - `goals` matching Learning Goals (trip, test, casual)
 - `weakArea` matching recurring errors if weakness-detected trigger

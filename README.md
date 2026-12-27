@@ -31,7 +31,7 @@ A personalized, structured daily Japanese tutor that runs inside [Claude Code](h
 ### 1. Clone or download this repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/japanese-tutor-skill.git
+git clone https://github.com/13rianK/japanese-tutor.git
 ```
 
 Or download the ZIP and extract it.
@@ -43,8 +43,8 @@ Or download the ZIP and extract it.
 mkdir -p ~/.claude/skills/japanese-tutor
 
 # Copy the skill files
-cp japanese-tutor-skill/SKILL.md ~/.claude/skills/japanese-tutor/SKILL.md
-cp japanese-tutor-skill/resources.json ~/.claude/skills/japanese-tutor/resources.json
+cp japanese-tutor/SKILL.md ~/.claude/skills/japanese-tutor/SKILL.md
+cp japanese-tutor/resources.json ~/.claude/skills/japanese-tutor/resources.json
 ```
 
 ### 3. That's it
@@ -120,7 +120,7 @@ or "any recommendations?", "resources". The tutor reads your history and recomme
 ## File Structure
 
 ```
-japanese-tutor-skill/
+japanese-tutor/
 ├── SKILL.md          # The skill instructions (loaded by Claude Code)
 ├── resources.json    # Curated resource database for recommendations
 └── README.md         # This file
@@ -164,7 +164,7 @@ You can open `history.md` at any time to review your vocabulary list, session lo
 
 This skill is a set of natural-language instructions in `SKILL.md` that Claude Code's agent follows during your session. It reads and writes `~/.claude/japanese-tutor/history.md` via Bash to persist your progress between conversations.
 
-There is no external server, no account, and no data sent anywhere beyond your local Claude Code session.
+There is no separate server or account. Your progress is stored in a file on your computer. The lesson itself, including the history that Claude reads, is processed by Claude like any other Claude Code conversation.
 
 ```
 /japanese-tutor invoked
